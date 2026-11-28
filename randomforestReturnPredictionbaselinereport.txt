@@ -1,0 +1,27 @@
+Burda biz goruruk ki, bizde heqiqeten sanki model herseyi dogru verir
+
+Amma bu eslinde bele deyil
+
+Buna one-step-ahead-forecasting deyilir
+
+Cunki bizde beledir, biz yenede istifade edende bugun ve sabah ki qiymetlerden istifade edirik
+
+one step ahead olan functionda biz deyirik
+
+bugun 1 ci gundur qiymet bu qederdir, 5 ci gun ne olacag
+
+one step ahead bunu deyemmez cunki o 2 ci gunu oyrenmeli, sonra 3 cu gunu oyrenmelidir
+
+sonra ise onlarin real qiymetini oyrenecek ve ele texmin ede-ede gedecek
+
+directionalda esas problem odurki, model oz icinde qanunauyğunluğu tapmaq isteyir
+
+amma eger meselen ortalama 0 faiz olarsa model deyecek deyismirem
+
+axi bes eyni input valueler olsa? 
+
+yene deyismese veya ferqli neticeler olsa bu uje problemlidir
+
+Model bu günlər arasında sabah qiymətin qalxacağını və ya düşəcəyini müəyyən etmək üçün kifayət qədər güclü əlaqə tapa bilməyəndə, Directional Accuracy aşağı çıxır.
+
+Hemde directional accuracy-e basqa amillerde tesir edir, sirketdaxili geden prosesler ve ya xeberler buna bir misal ola biler

@@ -1,0 +1,9 @@
+Random Forest alqoritmində Extrapolation problemi ortaya çıxır.
+
+Random Forest bir neçə Decision Tree-nin birlikdə işləməsi və onların nəticələrinin ortalamasının hesablanması prinsipinə əsaslanır.
+
+Decision Tree giriş məlumatları ilə çıxış məlumatları arasındakı əlaqəni müəyyən qərar qaydaları vasitəsilə öyrənir. Verilən input bu qaydalardan keçərək uyğun leaf node-a çatır və həmin leaf node-dakı target qiymətlərinin ortalaması proqnoz kimi qaytarılır.
+
+Lakin Decision Tree məlumatların arxasında dayanan ümumi riyazi qanunauyğunluğu tapıb onu training diapazonundan kənara davam etdirmir.
+
+Nəticədə Random Forest training dataset-dəki minimum və maksimum target qiymətləri ilə məhdudlaşır.
