@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Downloaded stock data (recreate with: python getthedata.py)
+data/
+amazon_data.csv
+
+# Model outputs written by the notebooks
+predictions.csv
+cv_metrics.csv
+final_metrics.csv
+xgb_*.csv
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Virtual environments and secrets
+venv/
+.venv/
+env/
+.env
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
