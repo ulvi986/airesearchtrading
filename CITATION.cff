@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+type: software
+title: "Code for: Improving the Evaluation and Computational Efficiency of Stock Market Prediction with GPU Accelerated Machine Learning and Pretrained Foundation Models"
+version: v1.0-paper
+repository-code: "https://github.com/ulvi986/airesearchtrading"
+authors:
+  - family-names: Qasimov
+    given-names: Huseyn
+    affiliation: Baku Engineering University
+  - family-names: Sherifzade
+    given-names: Ulvi
+    affiliation: Baku Engineering University
+keywords:
+  - stock market prediction
+  - GPU acceleration
+  - XGBoost
+  - random forest
+  - deep learning
+  - time series foundation models
+  - walk forward validation
+preferred-citation:
+  type: article
+  title: "Improving the Evaluation and Computational Efficiency of Stock Market Prediction with GPU Accelerated Machine Learning and Pretrained Foundation Models"
+  authors:
+    - family-names: Qasimov
+      given-names: Huseyn
+      affiliation: Baku Engineering University
+    - family-names: Sherifzade
+      given-names: Ulvi
+      affiliation: Baku Engineering University
+  journal: Big Data Mining and Analytics
+  status: submitted
+  year: 2026
